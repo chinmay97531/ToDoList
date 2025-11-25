@@ -1,4 +1,4 @@
-📌 To-Do List Application - Version A
+📌 To-Do List Application - Final Version
 # ToDoList
 
 A small, simple To-Do List frontend — clean, minimal, and easy to run.
